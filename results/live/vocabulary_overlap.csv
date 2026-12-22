@@ -1,0 +1,7 @@
+method,play_a,play_b,jaccard_similarity
+stem,macbeth,hamlet,0.3
+stem,macbeth,julius_caesar,0.30470446320868516
+stem,hamlet,julius_caesar,0.29221311475409834
+lemma,macbeth,hamlet,0.2531356898517674
+lemma,macbeth,julius_caesar,0.26471807628524047
+lemma,hamlet,julius_caesar,0.2546240276577355

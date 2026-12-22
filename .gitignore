@@ -1,0 +1,9 @@
+.venv/
+venv/
+.idea/
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+nltk_data/

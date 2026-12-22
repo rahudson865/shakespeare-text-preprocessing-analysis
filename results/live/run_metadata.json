@@ -1,0 +1,13 @@
+{
+  "nltk_version": "3.10.4",
+  "punctuation": "delete",
+  "lemma_pos": "n (default)",
+  "stemmer": "PorterStemmer (default)",
+  "stopword_count": 198,
+  "stopword_sha256": "47608d511aa4fec95139d41e487109ab4a260313745d397210dbf966b1d3c225",
+  "source_text_sha256": {
+    "macbeth": "d4a204352cfe5924cbae76f764225d120e9f7617d39cb8c949dedd3f306353ac",
+    "hamlet": "1eceab7027ad7e0cc25c6b6aadcb2e6bb070395cb2085f775ac732d63d5db240",
+    "julius_caesar": "a62d5a50106f348e9de81ac1a5d2fd8840d34d012a2924fab172ef607dcf45b0"
+  }
+}
